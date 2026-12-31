@@ -11,7 +11,7 @@ import {
 
 export const metadata: Metadata = {
     title: 'Email integration',
-    description: 'Connect a Gmail inbox to Client White to read, send and turn emails into tickets.',
+    description: 'Connect a Gmail inbox to Clientwise to read, send and turn emails into tickets.',
 }
 
 const DEFAULT_VIDEO_URL = 'https://ik.imagekit.io/devlee/email-service.mp4'
@@ -26,7 +26,7 @@ const features = [
 const steps = [
     { title: 'Create a Google Cloud project', text: 'In Google Cloud Console, create a project and enable the Gmail API.' },
     { title: 'Set up the OAuth consent screen', text: 'Choose External, add your app name and support email, and add yourself as a test user.' },
-    { title: 'Grant the Gmail scopes', text: 'Request compose, send and modify access. Client White never asks for more than it needs.' },
+    { title: 'Grant the Gmail scopes', text: 'Request compose, send and modify access. Clientwise never asks for more than it needs.' },
     { title: 'Authorise your account', text: 'Sign in with Google once. The server stores a refresh token and keeps the connection alive.' },
 ]
 
@@ -63,7 +63,7 @@ export default function EmailsPage() {
                             className="aspect-video w-full rounded-xl bg-black/5 object-cover dark:bg-white/5"
                             controls
                             preload="metadata"
-                            aria-label="Walkthrough of the Client White email service"
+                            aria-label="Walkthrough of the Clientwise email service"
                         >
                             <source src={videoUrl} type="video/mp4" />
                             Your browser does not support the video tag.

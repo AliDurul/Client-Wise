@@ -5,8 +5,8 @@ import BrandLogo from '@/components/shared/BrandLogo';
 import ForgotPasswordForm from '@/components/auth/ForgotPasswordForm';
 
 export const metadata: Metadata = {
-    title: 'Forgot password — Client White',
-    description: 'Request a password-reset link for your Client White account.',
+    title: 'Forgot password — Clientwise',
+    description: 'Request a password-reset link for your Clientwise account.',
     robots: { index: false, follow: false },
 };
 

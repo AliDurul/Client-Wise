@@ -163,7 +163,7 @@ export default function InvoiceForm({ invoice, customers, products, isEdit, erro
                         </div>
                         <div className="mt-6 space-y-1 text-gray-500 dark:text-gray-400">
                             <div>14 Granary Row, London EC1V 2NX, United Kingdom</div>
-                            <div>billing@clientwhite.demo</div>
+                            <div>billing@clientwise.demo</div>
                             <div>+44 20 7946 0321</div>
                         </div>
                     </div>

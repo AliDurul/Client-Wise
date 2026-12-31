@@ -14,26 +14,26 @@ const nunito = Nunito({
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const description =
-  "Client White is a CRM and helpdesk that brings customers, leads, support tickets, invoices, email and team chat into one workspace.";
+  "Clientwise is a CRM and helpdesk that brings customers, leads, support tickets, invoices, email and team chat into one workspace.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Client White | CRM and helpdesk", template: "%s | Client White" },
+  title: { default: "Clientwise | CRM and helpdesk", template: "%s | Clientwise" },
   description,
-  applicationName: "Client White",
+  applicationName: "Clientwise",
   authors: [{ name: "Ali Durul", url: "https://alidurul.dev" }],
   keywords: ["CRM", "helpdesk", "customer management", "lead tracking", "support tickets", "invoicing", "Next.js"],
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    siteName: "Client White",
-    title: "Client White | CRM and helpdesk",
+    siteName: "Clientwise",
+    title: "Clientwise | CRM and helpdesk",
     description,
     url: "/",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Client White | CRM and helpdesk",
+    title: "Clientwise | CRM and helpdesk",
     description,
   },
 };
@@ -46,7 +46,7 @@ export default function RootLayout({ children, }: Readonly<{ children: React.Rea
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <head>
-        <meta name="apple-mobile-web-app-title" content="Client White" />
+        <meta name="apple-mobile-web-app-title" content="Clientwise" />
       </head>
 
       <StoreProvider>

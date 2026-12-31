@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 
 /**
- * Realistic, deterministic demo dataset for Client White.
+ * Realistic, deterministic demo dataset for Clientwise.
  * Dates are relative to `now`, so dashboard charts always look current.
  * Same seed => same people and numbers every run. Only the ObjectIds are new.
  */
@@ -183,7 +183,7 @@ export function buildDemoData(now: Date = new Date(), demoPassword = "ClientWhit
         ["Premium 24/7 Support", "Round-the-clock support with a named account manager and 1 hour response on critical issues.", 399, "Support Plans"],
         ["CRM Onboarding Package", "Guided setup: import contacts, configure pipelines, roles and ticket categories.", 950, "Implementation"],
         ["Data Migration", "We move your customers, leads and invoices from spreadsheets or another CRM.", 1400, "Implementation"],
-        ["Custom Integration", "Connect Client White to your accounting, website forms or internal tools.", 2800, "Implementation"],
+        ["Custom Integration", "Connect Clientwise to your accounting, website forms or internal tools.", 2800, "Implementation"],
         ["Team Training Workshop", "Half-day live workshop for your team, with recorded sessions and a quick-start guide.", 600, "Training"],
         ["Admin Masterclass", "Two-hour session on roles, permissions, reporting and automation for administrators.", 350, "Training"],
         ["WhatsApp Integration", "Receive WhatsApp messages in the CRM and turn them into tickets or leads.", 120, "Add-ons"],

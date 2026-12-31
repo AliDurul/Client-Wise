@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
     return {
-        name: 'Client White',
-        short_name: 'Client White',
+        name: 'Clientwise',
+        short_name: 'Clientwise',
         description: 'CRM and helpdesk for customers, leads, tickets and invoices.',
         start_url: '/',
         display: 'standalone',
