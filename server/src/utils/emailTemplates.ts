@@ -11,7 +11,7 @@ const brandHeader = (title: string) => `
         <circle cx="22" cy="16" r="2.2" fill="#fff"/>
       </svg>
       <span style="font-size:22px;font-weight:800;color:#fff;letter-spacing:-0.5px;font-family:Arial,sans-serif;">
-        Client<span style="font-weight:500;opacity:0.8;">White</span>
+        Client<span style="font-weight:500;opacity:0.8;">wise</span>
       </span>
     </span>
     <h1 style="margin:16px 0 0;color:#ffffff;font-size:20px;font-weight:600;font-family:Arial,sans-serif;">${title}</h1>
@@ -21,7 +21,7 @@ const brandHeader = (title: string) => `
 const brandFooter = () => `
   <div style="text-align:center;padding:20px 24px;background-color:#f1f4fb;border-radius:0 0 8px 8px;">
     <p style="color:#9ca3af;font-size:12px;margin:0;font-family:Arial,sans-serif;">
-      © ${new Date().getFullYear()} Client White &nbsp;·&nbsp; This is an automated message, please do not reply.
+      © ${new Date().getFullYear()} Clientwise &nbsp;·&nbsp; This is an automated message, please do not reply.
     </p>
   </div>
 `;
@@ -75,11 +75,11 @@ export const verificationEmailTemp = ({ verificationCode }: { verificationCode: 
     brandHeader('Verify Your Email') +
     bodyBlock(
       p('Hello,') +
-      p('Thank you for signing up for <strong>Client White</strong>. Please verify your email address by clicking the button below:') +
+      p('Thank you for signing up for <strong>Clientwise</strong>. Please verify your email address by clicking the button below:') +
       ctaButton(verifyUrl, 'Verify Email Address') +
       p('This link will expire in <strong>2 hours</strong> for security reasons.') +
       p('If you did not create an account, you can safely ignore this email.') +
-      p('Best regards,<br/><strong>The Client White Team</strong>')
+      p('Best regards,<br/><strong>The Clientwise Team</strong>')
     ) +
     brandFooter()
   );
@@ -90,7 +90,7 @@ export const passResetReqTemp = ({ resetURL }: { resetURL: string }) => {
     brandHeader('Reset Your Password') +
     bodyBlock(
       p('Hello,') +
-      p('We received a request to reset the password for your <strong>Client White</strong> account. If you did not make this request, you can safely ignore this email.') +
+      p('We received a request to reset the password for your <strong>Clientwise</strong> account. If you did not make this request, you can safely ignore this email.') +
       p('To reset your password, click the button below:') +
       ctaButton(resetURL, 'Reset My Password') +
       p('This link will expire in <strong>1 hour</strong> for security reasons.') +
@@ -99,7 +99,7 @@ export const passResetReqTemp = ({ resetURL }: { resetURL: string }) => {
           ⚠️ If you did not request a password reset, please contact our support team immediately.
         </p>
       </div>` +
-      p('Stay safe,<br/><strong>The Client White Team</strong>')
+      p('Stay safe,<br/><strong>The Clientwise Team</strong>')
     ) +
     brandFooter()
   );
@@ -110,7 +110,7 @@ export const passResetSuccessTemp = () => {
     brandHeader('Password Reset Successful') +
     bodyBlock(
       p('Hello,') +
-      p('Your <strong>Client White</strong> password has been successfully reset.') +
+      p('Your <strong>Clientwise</strong> password has been successfully reset.') +
       `<div style="text-align:center;margin:28px 0;">
         <div style="display:inline-block;background-color:#ecfdf5;border-radius:50%;width:60px;height:60px;line-height:60px;text-align:center;">
           <span style="font-size:28px;">✓</span>
@@ -125,7 +125,7 @@ export const passResetSuccessTemp = () => {
           <li>Contact support if you notice unusual activity</li>
         </ul>
       </div>` +
-      p('Thank you,<br/><strong>The Client White Team</strong>')
+      p('Thank you,<br/><strong>The Clientwise Team</strong>')
     ) +
     brandFooter()
   );
@@ -133,10 +133,10 @@ export const passResetSuccessTemp = () => {
 
 export const welcomeEmailTemp = ({ name }: { name: string }) => {
   return wrapper(
-    brandHeader(`Welcome to Client White, ${name}!`) +
+    brandHeader(`Welcome to Clientwise, ${name}!`) +
     bodyBlock(
       p('Hey there 👋') +
-      p('Welcome to <strong>Client White</strong> — your all-in-one workspace for customers, leads, support tickets, and invoices.') +
+      p('Welcome to <strong>Clientwise</strong> — your all-in-one workspace for customers, leads, support tickets, and invoices.') +
       p('Here are a few things you can do to get started:') +
       `<ul style="margin:0 0 14px;padding-left:20px;font-size:15px;color:#374151;font-family:Arial,sans-serif;line-height:1.8;">
         <li><strong>Customers</strong> — keep every contact and conversation in one place</li>
@@ -146,7 +146,7 @@ export const welcomeEmailTemp = ({ name }: { name: string }) => {
       </ul>` +
       ctaButton(`${env.FRONTEND_URL}/`, 'Open Your Dashboard') +
       p("We're glad to have you on board. Let's get to work!") +
-      p('Cheers,<br/><strong>The Client White Team</strong>')
+      p('Cheers,<br/><strong>The Clientwise Team</strong>')
     ) +
     brandFooter()
   );
@@ -159,7 +159,7 @@ export const errorEmailTemp = (error: { statusCode?: number; message?: string; s
     </div>` +
     bodyBlock(
       p('Dear Developer,') +
-      p('An unhandled error has occurred in the <strong>Client White</strong> application:') +
+      p('An unhandled error has occurred in the <strong>Clientwise</strong> application:') +
       `<div style="text-align:center;margin:20px 0;">
         <span style="font-size:28px;font-weight:800;color:#ef4444;font-family:Arial,sans-serif;">
           Error ${error.statusCode ?? 500}
@@ -179,7 +179,7 @@ ${error.stack}
           </details>`
         : '') +
       p('Please investigate and resolve the issue as soon as possible.') +
-      p('Thank you,<br/><strong>The Client White Dev Team</strong>')
+      p('Thank you,<br/><strong>The Clientwise Dev Team</strong>')
     ) +
     brandFooter()
   );

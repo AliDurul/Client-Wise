@@ -7,7 +7,7 @@ import OverviewSkeleton from "@/components/dashboard/owerview/OverviewSkeleton";
 
 export const metadata = {
   title: "Dashboard",
-  description: "Client White dashboard: customers, leads, tickets and invoices at a glance.",
+  description: "Clientwise dashboard: customers, leads, tickets and invoices at a glance.",
 };
 
 export default async function Home() {

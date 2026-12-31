@@ -61,7 +61,6 @@ pnpm dev
         <tr>
             <td colspan="3" style="padding: 10px; background-color: #ecf0f1;">
                 <h2>🌟What is Clientwise CRM?</h2>
-                <p><em>The live demo and the app interface show the name "Client White". It is the same project.</em></p>
                 <p>Clientwise is a modern, multi-tenant CRM and helpdesk platform built for teams who need customer management, ticketing, invoicing, and real-time chat. It pairs a Next.js 15 frontend (App Router) with an Express API backend and MongoDB for persistence. The project includes authentication, role-based access, socket-powered real-time features, and integrations for file uploads and external APIs.
 </p>
                 <h2>⚙️ Features</h2>

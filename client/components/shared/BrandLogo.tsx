@@ -8,7 +8,7 @@ type Props = {
     markOnly?: boolean;
 };
 
-/** Client White wordmark. SVG, so it follows the current text color in light and dark mode. */
+/** Clientwise wordmark. SVG, so it follows the current text color in light and dark mode. */
 export default function BrandLogo({ className = '', size = 32, markOnly = false }: Props) {
     return (
         <span className={`inline-flex items-center gap-2.5 ${className}`}>
@@ -24,7 +24,7 @@ export default function BrandLogo({ className = '', size = 32, markOnly = false 
             </svg>
             {!markOnly && (
                 <span className="text-xl font-extrabold tracking-tight">
-                    Client<span className="font-medium opacity-70"> White</span>
+                    Client<span className="font-medium opacity-70">wise</span>
                 </span>
             )}
         </span>

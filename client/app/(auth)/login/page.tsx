@@ -6,16 +6,16 @@ import BrandLogo from '@/components/shared/BrandLogo';
 
 export const metadata: Metadata = {
     title: 'Sign in',
-    description: 'Sign in to Client White to manage customers, leads, support tickets and invoices in one workspace.',
+    description: 'Sign in to Clientwise to manage customers, leads, support tickets and invoices in one workspace.',
     alternates: { canonical: '/login' },
-    openGraph: { url: '/login', siteName: 'Client White', type: 'website', images: ['/opengraph-image'] },
+    openGraph: { url: '/login', siteName: 'Clientwise', type: 'website', images: ['/opengraph-image'] },
     twitter: { card: 'summary_large_image', images: ['/opengraph-image'] },
 };
 
 const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
-    name: 'Client White',
+    name: 'Clientwise',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     description: 'CRM and helpdesk for customers, leads, support tickets, invoices, email and team chat.',
@@ -97,7 +97,7 @@ export default function LoginPage() {
 
                 <div className="w-full max-w-[420px]">
                     <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-                        Sign in to Client White
+                        Sign in to Clientwise
                     </h2>
                     <p className="mb-8 mt-2 text-base text-slate-600 dark:text-slate-400">
                         Use your work email to open your dashboard.
